@@ -1,3 +1,7 @@
+> This dataset was used as the foundation for [LennyLive](https://github.com/RajatPM07/LennyLive),
+> a Chrome extension that won Lenny Rachitsky's April 2026 build challenge.
+> The build is the artifact. This is the raw material.
+
 # Lenny's Data (Free public starter pack)
 
 A comprehensive archive of [Lenny's Podcast](https://www.lennyspodcast.com) transcripts and [Lenny's Newsletter](https://www.lennysnewsletter.com) posts, in AI-friendly markdown, to inspire you to build something with this unique dataset.
